@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+<markers>
+    {% for ad in add %}
+        <marker id="{{ ad.id }}" name="{{ ad.address1 }}" address="{{ ad.address2 }}" lat="{{ ad.lat }}" lng="{{ ad.lng }}"/>
+    {% endfor %}
+</markers>-->
+<markers>
+    <marker id="1" name="109 (2nd floor) Women College gate" address="Sadar Road" lat="23.730225" lng="90.419662"/>
+    <marker id="2" name="Faruk Chamber (6th floor) 14, Sheikh Muj" address="Pathantuly Chowmuhani, Agrabad" lat="23.730225" lng="90.412560"/>
+    <marker id="3" name="67/58, Nazrul Avenue" address="Nahar Plaza (2nd Floor) Kandir Par" lat="23.730225" lng="90.419563"/>
+    <marker id="4" name="Rahmat Tower (3rd floor)" address="19, Dilkusha, Motijheel, C/A" lat="23.730225" lng="90.429558"/>
+    <marker id="5" name="Faridpur Tower (3rd floor)" address="Mujib Road, Niltoli" lat="23.730225" lng="90.439560"/>
+    <marker id="6" name="Ali Bhaban (1st floor) " address="A/7, Mazid Sharani, Sonadanga" lat="23.730225" lng="90.449562"/>
+    <marker id="7" name="Mojlish Mansion (3rd floor)" address="51 Thana Ghat, Jubli Road" lat="23.730225" lng="90.459564"/>
+    <marker id="8" name="Nodi Bangla Tower (3rd floor) " address="Stadium para,Main Road" lat="23.730225" lng="90.469559"/>
+    <marker id="9" name="Fareast Tower (4th Floor)" address="35, Topkhana Road" lat="23.730225" lng="90.417564"/>
+    <marker id="10" name="Talukder Bashar Plaza (4th floor)" address="BoroGola, College Road" lat="23.730225" lng="90.489563"/>
+    <marker id="11" name="Shah Jamal Market (3rd floor)" address="Station Road, Grand Hotel More" lat="23.730225" lng="90.499557"/>
+    <marker id="12" name="Mohona - 01  Sunamgonj Road" address="Pathan tola" lat="23.731224" lng="90.419563"/>
+    <marker id="13" name="Rahmat Tower (3rd floor) " address="19, Dilkusha, Motijheel, C/A " lat="23.732225" lng="90.419563"/>
+    <marker id="19" name="Chandana Plaza  (4th floor)" address="Dhaka Road Jaydubpur ,  Chowrasta" lat="23.733225" lng="90.419563"/>
+    <marker id="20" name="Shohitun Nesa Tower (2rd Floor)" address="101 B. B  Road" lat="23.734224" lng="90.419563"/>
+</markers>

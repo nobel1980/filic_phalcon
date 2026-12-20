@@ -1,0 +1,4 @@
+[26-Dec-2017 08:34:06 UTC] PHP Warning:  readfile(files/FinacialReports/u00a29xxczcl793k45rv.pdf): failed to open stream: No such file or directory in /home/fareast/public_html/app/controllers/FinancialinformationController.php on line 110
+[26-Dec-2017 09:39:56 UTC] PHP Notice:  Undefined variable: product in /home/fareast/public_html/app/controllers/ProductplanController.php on line 76
+[26-Dec-2017 09:39:56 UTC] PHP Notice:  Trying to get property of non-object in /home/fareast/public_html/app/controllers/ProductplanController.php on line 76
+[26-Dec-2017 14:33:10 UTC] PHP Warning:  readfile(files/FinacialReports/u00a29xxczcl793k45rv.pdf): failed to open stream: No such file or directory in /home/fareast/public_html/app/controllers/FinancialinformationController.php on line 110
