@@ -1,0 +1,456 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Administrator</LastAuthor>
+  <LastSaved>2019-07-10T10:19:13Z</LastSaved>
+  <Version>15.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>7755</WindowHeight>
+  <WindowWidth>20490</WindowWidth>
+  <WindowTopX>0</WindowTopX>
+  <WindowTopY>0</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s66" ss:Name="Hyperlink">
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#0563C1"
+    ss:Underline="Single"/>
+  </Style>
+  <Style ss:ID="s62">
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#0000FF" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s63">
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Font ss:FontName="Arial" x:Family="Swiss"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Font ss:FontName="Arial" x:Family="Swiss"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="7" ss:ExpandedRowCount="41" x:FullColumns="1"
+   x:FullRows="1">
+   <Column ss:Index="5" ss:Width="123"/>
+   <Column ss:AutoFitWidth="0" ss:Width="69"/>
+   <Row>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">id</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">name</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">address</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">discount</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">person</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">mobile</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">email</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Green Life Hospital Ltd</Data></Cell>
+    <Cell><Data ss:Type="String">32, Bir Uttam, K.M. Shafiullah Sarak,  Green Road, Dhaka-1205</Data></Cell>
+    <Cell><Data ss:Type="String">5% Discount on Bed Rent&lt;br/&gt; 20% Discount on Pathological tests&lt;br/&gt; 20% Discount on CT Scan/USG/Color Doppler/Endosecopy.</Data></Cell>
+    <Cell><Data ss:Type="String">Nurun Nahar</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01823934693</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:greenlifehospital@yahoo.com"><Data
+      ss:Type="String">greenlifehospital@yahoo.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Universal Medical College &amp; Hospital Ltd</Data></Cell>
+    <Cell><Data ss:Type="String">74G/75, Peacock Square,  New Airport Road, Mohakhali, Dhaka-1215</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent&lt;br/&gt; 25% Discount on Pathological tests&lt;br/&gt;  15% Discount on CT Scan/USG/Color Doppler/Endosecopy.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. Aminul Islam (Sumon)</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01841490025</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:info@ayshamemorialhospital.com"><Data
+      ss:Type="String">info@ayshamemorialhospital.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Al-Helal Specialized Hospital Ltd</Data></Cell>
+    <Cell><Data ss:Type="String">150, Rokeya Sarani, Senpara Parbota,  Mirpur-10,Dhaka-1216</Data></Cell>
+    <Cell><Data ss:Type="String">15% Discount on Bed Rent&lt;br/&gt; 35% Discount on Pathological tests&lt;br/&gt;  20% Discount on CT Scan/USG/Color Doppler/Endosecopy&lt;br/&gt;</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. Shafiqul Islam</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01711156001</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:ahsh.bd@gmail.com"><Data
+      ss:Type="String">ahsh.bd@gmail.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">Salauddin Specialized Hospital</Data></Cell>
+    <Cell><Data ss:Type="String">44/A, Hatkhola Road, Tikatuli, Wari, Dhaka-1203</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent&lt;br/&gt; 20% Discount on Pathological tests&lt;br/&gt; 10% Discount on CT Scan/USG/Color Doppler/Endosecopy&lt;br/&gt; 10% Discount on Physiotherapy&lt;br/&gt; 10% Discount on Dental&lt;br/&gt; 10% Discount on Vaccine.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Sarif M Hassan (Shamim)</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01711035050</Data></Cell>
+    <Cell><Data ss:Type="String">smsh_shamim@yahoo.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Japan Bangladesh Friendship Medical Services Ltd</Data></Cell>
+    <Cell><Data ss:Type="String">55 Satmasjid Road, Zigatola Bustand, Dhaka 1209</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent&lt;br/&gt; 15% Discount on Pathological tests&lt;br/&gt; 10% Discount on Imaging.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. Nur Alam</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01717760300</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:alam@jbfh.org.bd"><Data ss:Type="String">alam@jbfh.org.bd</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+    <Cell><Data ss:Type="String">Monowara Hospital (Pvt.) Ltd</Data></Cell>
+    <Cell><Data ss:Type="String">54, Siddeshwari Road, Dhaka-1217</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. Sadek Sikder</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01673914890</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:sadek@monowarahospital.com.bd"><Data
+      ss:Type="String">sadek@monowarahospital.com.bd</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">Samorita Hospital Limited</Data></Cell>
+    <Cell><Data ss:Type="String">89/1, Panthapath, Dhaka-1215</Data></Cell>
+    <Cell><Data ss:Type="String">15% Discount on Hospital Bill&lt;br/&gt; 20% Discount on All Laboratory &amp; Radiological Investigation&lt;br/&gt; 25% Discount on Executive Health &amp; Cardiac Checkup.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. Nurul Islam Tuhin</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01711600925</Data></Cell>
+    <Cell><Data ss:Type="String">mnislamshl@gmail.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="String">Pan Pacific Hospital, Training &amp; Research Institute Ltd</Data></Cell>
+    <Cell><Data ss:Type="String">24, Outer Circular Road, Motijheel, PirJongi Mazer,Shajahanpur, Dhaka 1217.</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on Bed Rent&lt;br/&gt; 40% Discount on Pathologocal Tests&lt;br/&gt; 30% Discount on X-Ray, ECG, USG, Echo.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. Abdur Rahim Talukder</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01711220536</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:mdrahim18@gmail.com"><Data
+      ss:Type="String">mdrahim18@gmail.com</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="Number">9</Data></Cell>
+    <Cell><Data ss:Type="String">United Hospital Limited</Data></Cell>
+    <Cell><Data ss:Type="String">Plot-15, Road-71,Gulshan,Dhaka-1212.</Data></Cell>
+    <Cell><Data ss:Type="String">9% Discount on Bed Rent&lt;br/&gt; 9% Discount on Pathologocal Tests&lt;br/&gt; 9% Discount on CT Scan,  USG, color Doppler.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Syed Ashraf-ul-Masum</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01914001403</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:syed.masum@uhlbd.com"><Data
+      ss:Type="String">syed.masum@uhlbd.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">Enam Medical College and Hospital</Data></Cell>
+    <Cell><Data ss:Type="String">9/3, parboti Nagar, Thana Road, Savar, Dhaka-1340</Data></Cell>
+    <Cell><Data ss:Type="String">25% Discount on Bed Rent&lt;br/&gt; 25% Discount on Pathological tests&lt;br/&gt; 25% Discount on CT Scan/USG/Color Doppler/Endosecopy&lt;br/&gt; 25% Discount on Physiotherapy&lt;br/&gt; 25% Discount on Dental&lt;br/&gt; 25% Discount on Vaccine.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Babul Rudra</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01712922866</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:brudraemch@yahoo.com"><Data
+      ss:Type="String">brudraemch@yahoo.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">11</Data></Cell>
+    <Cell><Data ss:Type="String">Shahabuddin Medical College Hospital</Data></Cell>
+    <Cell><Data ss:Type="String">House no-15 &amp; 16, Road no-113/A Gulshan-2, Dhaka-1212</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent&lt;br/&gt; 25% Discount on Pathological tests&lt;br/&gt; 25% Discount on Radiological &amp; Imaging tests.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. A. Khair</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01717439218</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:smch@shahabuddinmedical.org"><Data
+      ss:Type="String">smch@shahabuddinmedical.org</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="Number">12</Data></Cell>
+    <Cell><Data ss:Type="String">Central Hospital Limited</Data></Cell>
+    <Cell><Data ss:Type="String">House no -2, Road no-5,  Green Road, Dhanmondi, Dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">5% on Bad Rent&lt;br/&gt; 20% on Pathological Test&lt;br/&gt;  10% CT Scan/USG/Color Doppler/Endosecopy.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. Abdulla-Al- Mamun</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01731213511</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:mamunchl81@gmail.com"><Data
+      ss:Type="String">mamunchl81@gmail.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">13</Data></Cell>
+    <Cell><Data ss:Type="String">Apollo Hospitals Dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">Plot-81, Block-E, BasundharaR/A Dhaka-1229</Data></Cell>
+    <Cell><Data ss:Type="String">No discount; Only Credit Facilities.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. Shafayetul Islam</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01730160500</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:shafayetul.islam@apollo.com"><Data
+      ss:Type="String">shafayetul.islam@apollo.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">14</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Cardiac Hospital</Data></Cell>
+    <Cell><Data ss:Type="String">House no-1, Road no-4,Dhanmondi, Dhaka-1205.</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Saifur Rahman Lenin</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01766663456</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:lenin@labaidgroup.com"><Data
+      ss:Type="String">lenin@labaidgroup.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Health Check-Up Limited</Data></Cell>
+    <Cell><Data ss:Type="String">House no-1, Road no-4,Dhanmondi, Dhaka-1205.</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Md. Jahidur Rahman Shohag</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">01766660333</Data></Cell>
+    <Cell ss:StyleID="s66" ss:HRef="mailto:jrahman96@gmail.com"><Data
+      ss:Type="String">jrahman96@gmail.com</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">16</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Specialized Hospital</Data></Cell>
+    <Cell><Data ss:Type="String">House no-1, Road no-4,Dhanmondi, Dhaka-1205.</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">17</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Gulshan</Data></Cell>
+    <Cell><Data ss:Type="String">House-13/A, Road-35,Gulshan-2, Dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">18</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Mirpur</Data></Cell>
+    <Cell><Data ss:Type="String">Prince Bazar Bus Stand,Mirpur-1, Dhaka.</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">19</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Uttara</Data></Cell>
+    <Cell><Data ss:Type="String">House-15, Road-12, Sector-6, Uttara, Dhaka.</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">20</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Sylhet</Data></Cell>
+    <Cell><Data ss:Type="String">189 East Dorga Gate, Sylhet</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">21</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Chittagong</Data></Cell>
+    <Cell><Data ss:Type="String">Golpahar More, Chittagong</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">22</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Faridpur</Data></Cell>
+    <Cell><Data ss:Type="String">5/1, Faridpur Tower, Mujib Road, Faridpur</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">23</Data></Cell>
+    <Cell><Data ss:Type="String">Labaid Khulna</Data></Cell>
+    <Cell><Data ss:Type="String">Plot-A5, Majid Sarani, Sonadangga, Khulna.</Data></Cell>
+    <Cell><Data ss:Type="String">20% Discount on all Pathologocal &amp; Biochemistry Tests&lt;br/&gt; 10% Discount on X-Ray, ETT, CT Scan, Echo, MRI, USG, ECG&lt;br/&gt; 5% Discount on Bed Charge.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">24</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Trust</Data></Cell>
+    <Cell><Data ss:Type="String">House no-48, Road no-9/A,Satmasjid Road, Dhanmondi, Dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">25</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Hospital</Data></Cell>
+    <Cell><Data ss:Type="String">House no-68, Road no-9/A,Dhanmondi R/A, Dhaka-1209(Near Sankar Bus Stand)</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only 35% Discount for all kinds of Pathological tests (Excluding PCR) 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI)</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">26</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Medical Imaging Center</Data></Cell>
+    <Cell><Data ss:Type="String">House no-58, Road no-2/A,Zigatola Bus Stand,Dhanmondi R/A, Dhaka-1209 </Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">27</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Medical College &amp; Hospital</Data></Cell>
+    <Cell><Data ss:Type="String">1/1-B, Kallyanpur  Mirpur Road, Dhaka-1207</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">28</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Hospital &amp; Diagnostic Center  (Fouad-al-Khateeb Unit)</Data></Cell>
+    <Cell><Data ss:Type="String">2/2, Kallyanpur (Bus Stand) Mirpur Road, Dhaka-1207</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">29</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Diagnostic &amp; Consultation Center,  Doyagonj</Data></Cell>
+    <Cell><Data ss:Type="String">28, Doyagonj (Hat Lane), Sutrapur, Dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Diagnostic &amp; Consultation Center,  Badda</Data></Cell>
+    <Cell><Data ss:Type="String">Badda Tower, Cha 72/1,Uttar Badda, Pragati Sarani, Dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">31</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Diagnostic &amp; Consultation Center, Lalbagh</Data></Cell>
+    <Cell><Data ss:Type="String">27/4, Dhakeswary Road,Lalbagh, dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">32</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Hospital, Sylhet</Data></Cell>
+    <Cell><Data ss:Type="String">Sobhani Ghat Point, Sylhet</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">33</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Diagnostic &amp; Consultation Center, Uttara</Data></Cell>
+    <Cell><Data ss:Type="String">House-54, Sector-13,Garib-E-Newaz Avenue, Uttara, Dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">34</Data></Cell>
+    <Cell><Data ss:Type="String">Ibn Sina Medical Cheek-Up Unit  (Only for abroad going clients)</Data></Cell>
+    <Cell><Data ss:Type="String">Badda Tower, Cha 72/1, Uttar Badda, Pragati Sarani, Dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">35</Data></Cell>
+    <Cell><Data ss:Type="String">Islami Bank Hospital, Dhaka</Data></Cell>
+    <Cell><Data ss:Type="String">Al-Razi Complex (11th floor), 166, Shaheed Syed Nazrul Islam Sarani Purana Paltan, Dhaka-1000</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 35% Discount for all kinds of Pathological tests (Excluding PCR)&lt;br/&gt; 30% Discount for all kinds of Radiological &amp; Imaging tests (Excluding MRI).</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">36</Data></Cell>
+    <Cell><Data ss:Type="String">Islami Bank Hospital, Motijheel</Data></Cell>
+    <Cell><Data ss:Type="String">24/B, Outer Circular Rd, Dhaka 1217</Data></Cell>
+    <Cell><Data ss:Type="String">40% Discount on Pathological &amp; Laboratorial tests&lt;br/&gt; 35% on Radiological &amp; Imaging testing&lt;br/&gt; 5% on all kinds of Bangladeshi Medicine in General.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">37</Data></Cell>
+    <Cell><Data ss:Type="String">Islami Bank Hospital, Rajshahi</Data></Cell>
+    <Cell><Data ss:Type="String">Laxmipur more, Rajshahi-6000</Data></Cell>
+    <Cell><Data ss:Type="String">40% Discount on Pathological &amp; Laboratorial tests&lt;br/&gt; 35% on Radiological &amp; Imaging testing&lt;br/&gt; 5% on all kinds of Bangladeshi Medicine in General.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">38</Data></Cell>
+    <Cell><Data ss:Type="String">Islami Bank Hospital, Barishal</Data></Cell>
+    <Cell><Data ss:Type="String">Chandmari Bandroad, Barisal</Data></Cell>
+    <Cell><Data ss:Type="String">40% Discount on Pathological &amp; Laboratorial tests&lt;br/&gt; 35% on Radiological &amp; Imaging testing&lt;br/&gt; 5% on all kinds of Bangladeshi Medicine in General.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">39</Data></Cell>
+    <Cell><Data ss:Type="String">Islami Bank Hospital, Khulna</Data></Cell>
+    <Cell><Data ss:Type="String">42, Khanjahan Ali Road, Khulna.</Data></Cell>
+    <Cell><Data ss:Type="String">40% Discount on Pathological &amp; Laboratorial tests&lt;br/&gt; 35% on Radiological &amp; Imaging testing&lt;br/&gt; 5% on all kinds of Bangladeshi Medicine in General.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">40</Data></Cell>
+    <Cell><Data ss:Type="String">Asgar Ali Hospital</Data></Cell>
+    <Cell><Data ss:Type="String">111/1/A, Distillery Road,Gandaria, Dhaka-1204</Data></Cell>
+    <Cell><Data ss:Type="String">10% Discount on Bed Rent Only&lt;br/&gt; 25% Discount for all kinds of Pathological, Labroratorial,  Radiological &amp; Imaging tests.</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+    <Cell ss:StyleID="s63"><Data ss:Type="String"></Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>600</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+   </Print>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>22</ActiveRow>
+     <ActiveCol>9</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

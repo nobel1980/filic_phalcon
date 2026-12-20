@@ -1,0 +1,213 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Administrator</LastAuthor>
+  <LastPrinted>2019-07-25T10:14:42Z</LastPrinted>
+  <LastSaved>2019-07-25T10:15:29Z</LastSaved>
+  <Version>15.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>3120</WindowHeight>
+  <WindowWidth>7545</WindowWidth>
+  <WindowTopX>0</WindowTopX>
+  <WindowTopY>0</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s65">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="12" ss:Color="#0000FF"
+    ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="12"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="20" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Size="12"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="3" ss:ExpandedRowCount="25" x:FullColumns="1"
+   x:FullRows="1">
+   <Column ss:Index="2" ss:Width="199.5"/>
+   <Column ss:Width="393"/>
+   <Row ss:Height="26.25">
+    <Cell ss:Index="2" ss:StyleID="s69"><Data ss:Type="String">Incharges Information in Website</Data></Cell>
+   </Row>
+   <Row ss:Index="3" ss:Height="15.75">
+    <Cell ss:StyleID="s65"><Data ss:Type="String">id</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">name</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">designation</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md. Hemayet Ullah</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Chief Executive Officer</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md. Ali Hossain</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Chief Consultant</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Syed Abdul Aziz</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">DMD &amp; Company Secretary</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Mohammed Alamgir Kabir FCA, FLMI, ARA</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">DMD &amp; CFO</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Mustafizur Rahman</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">AMD &amp; Head of Dev Admin</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md. Abdur Rahim Bhuiyan, ABIA</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">SEVP &amp; Head of Policyholder Services Department</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md. Kamrul Hasan Khan</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">SEVP &amp; In-charge, Finance &amp; Accounts (Ekok)</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md. Majedul Islam</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">SEVP &amp; Head of IT</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Amir Mohammed Ibrahim</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">SEVP &amp; In-charge, Real Estate Department</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md.Habibullah Bahar, FLMI</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">EVP &amp; Chief Underwriter</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md Kamal Hosen Hawlader</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">EVP &amp; Head of Internal Control &amp; Compliance Department</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Sk. Abdul Razzaque</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">EVP &amp; In-charge, Banking &amp; Investment Department and PF Department</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md. Zakir Hossain</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">EVP &amp; In-charge, HRD</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Samira Yunus</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">JEVP &amp; In-charge, Actuarial Department</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md. Firoz Shah Alam</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">JEVP &amp; In-charge General Service Department and Head of BCD</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md. Nazrul Islam</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">JEVP &amp; In-charge, Share Department</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Major (Retd.) Md. Abu Taher Belal </Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">JEVP &amp; Chief Security Officer</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Md. Lokman Faruque</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">SVP &amp; In-charge, IT Department</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Shahadat Hossain Hazari</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">SVP &amp; Deputy Chief Underwriter </Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">K. M. Shamsuddin</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">SVP &amp; In-charge, Finance &amp; Account Department (SB)</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Mohammad Shahinul Islam</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">JSVP &amp; In-charge, DEV Admin (EKOK)</Data></Cell>
+   </Row>
+   <Row ss:Height="15">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Mukhtar Hossain Al-Azhari</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">VP &amp; Shariah Secretary, Shariah Department</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Layout x:Orientation="Landscape"/>
+    <Footer x:Data="&amp;RDate: 25.07.2019"/>
+   </PageSetup>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>600</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+   </Print>
+   <Selected/>
+   <TopRowVisible>9</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>2</ActiveRow>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
